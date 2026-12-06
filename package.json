@@ -1,0 +1,15 @@
+{
+  "name": "tmd-bot-api",
+  "version": "2.0.0",
+  "description": "Bot de Discord + API de .LUA PANEL (XP, ranking, juegos, comunidad, calendario navideño, admin)",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
